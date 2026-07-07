@@ -1,6 +1,6 @@
-# Kimi plugin for Claude Code
+# Kimi plugin for Claude Code and Codex
 
-This plugin is for Claude Code users who want to delegate code reviews or tasks to
+This plugin is for Claude Code and Codex users who want to delegate code reviews or tasks to
 Google's Kimi CLI ([kimi.google/docs/cli/using](https://kimi.google/docs/cli/using)).
 
 ## What You Get
